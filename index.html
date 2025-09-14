@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundación Médica Pro</title>
+    <link rel="stylesheet" href="styles/foundation_v2.css">
+    <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo"><i class="fas fa-heartbeat"></i> Fundación Médica Pro</div>
+        <nav>
+            <ul>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#estadisticas">Estadísticas</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Cuidamos tu salud, transformamos vidas</h1>
+        <p>Más de 10 años apoyando a comunidades vulnerables</p>
+        <button class="btn-cta">Conócenos</button>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="cards">
+        <h2>Nuestros Servicios</h2>
+        <div class="card-container">
+            <div class="card" onclick="abrirModal('consulta')">
+                <i class="fas fa-user-md"></i>
+                <h3>Consultas</h3>
+                <p>Atención médica especializada.</p>
+            </div>
+            <div class="card" onclick="abrirModal('donacion')">
+                <i class="fas fa-hand-holding-heart"></i>
+                <h3>Donaciones</h3>
+                <p>Apoya a quienes más lo necesitan.</p>
+            </div>
+            <div class="card" onclick="abrirModal('voluntariado')">
+                <i class="fas fa-users"></i>
+                <h3>Voluntariado</h3>
+                <p>Únete a nuestra misión solidaria.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section id="estadisticas" class="stats">
+        <h2>Nuestras Cifras</h2>
+        <div class="stats-container">
+            <div class="stat"><span id="count1">0</span> Pacientes</div>
+            <div class="stat"><span id="count2">0</span> Médicos</div>
+            <div class="stat"><span id="count3">0</span> Proyectos</div>
+        </div>
+        <canvas id="myChart"></canvas>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials">
+        <h2>Testimonios</h2>
+        <div class="carousel">
+            <div class="testimonial active">
+                <p>"Gracias a la fundación, mi familia tiene acceso a salud gratuita."</p>
+                <h4>- María G.</h4>
+            </div>
+            <div class="testimonial">
+                <p>"El voluntariado me cambió la vida, ahora puedo ayudar a otros."</p>
+                <h4>- Dr. López</h4>
+            </div>
+        </div>
+        <div class="carousel-buttons">
+            <button onclick="cambiarTestimonio(-1)">&#10094;</button>
+            <button onclick="cambiarTestimonio(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <h2>Contáctanos</h2>
+        <form id="contactForm">
+            <input type="text" id="nombre" placeholder="Nombre">
+            <input type="email" id="correo" placeholder="Correo">
+            <textarea id="mensaje" placeholder="Mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Fundación Médica Pro</p>
+        <div class="social">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal()">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="scripts/foundation_v2.js"></script>
+</body>
+
+</html>
